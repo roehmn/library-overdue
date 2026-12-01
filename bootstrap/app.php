@@ -22,8 +22,13 @@ return Application::configure(basePath: dirname(__DIR__))
         commands: __DIR__.'/../routes/console.php',
         health: '/up',
     )
-    ->withMiddleware(function (Middleware $middleware): void {
-        //
+     ->withMiddleware(function (Middleware $middleware): void {
+        // API only: never redirect an unauthenticated visitor to a login page.
+        $middleware->redirectGuestsTo(fn (Request $request) => null);
+
+        // Laravel sits behind the Apache TLS proxy on this machine; trust its
+        // forwarded headers so requests are recognised as HTTPS.
+        $middleware->trustProxies(at: '127.0.0.1');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

@@ -22,12 +22,17 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        RateLimiter::for('login', function (Request $request) {
-    return Limit::perMinute(5)->by(strtolower((string) $request->input('email')).'|'.$request->ip());
-    });
+        // Do not announce the PHP version in a response header.
+        header_remove('X-Powered-By');
 
-    RateLimiter::for('api', function (Request $request) {
-    return Limit::perMinute(60)->by($request->user()?->id ?: $request->ip());
-    });
+        // Login: 5 attempts per minute for each email and address.
+        RateLimiter::for('login', function (Request $request) {
+            return Limit::perMinute(5)->by(strtolower((string) $request->input('email')).'|'.$request->ip());
+        });
+
+        // Everything else: 60 requests per minute for each user (or address when not signed in).
+        RateLimiter::for('api', function (Request $request) {
+            return Limit::perMinute(60)->by($request->user()?->id ?: $request->ip());
+        });
     }
 }
