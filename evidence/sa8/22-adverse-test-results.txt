@@ -1,0 +1,38 @@
+﻿Adverse test results - Project 14 Library Overdue Notification System (fictional demo data)
+Run: 2026-12-02 13:46:58   API: https://localhost:8443/api/v1
+
+
+Id Test                                            Expected                             Actual                                 Result
+-- ----                                            --------                             ------                                 ------
+A1 No token is refused                             401 UNAUTHENTICATED                  401 UNAUTHENTICATED                    PASS  
+A2 Garbage token is refused                        401                                  401                                    PASS  
+A3 Tampered token is refused                       401                                  401                                    PASS  
+A4 Logout revokes the token                        200 then 204 then 401                200, 204, 401                          PASS  
+A5 Wrong password is refused                       401 INVALID_CREDENTIALS              401 INVALID_CREDENTIALS                PASS  
+A6 Unknown email and wrong password look identical same status, code, message           401 / 401                              PASS  
+A7 Brute force is rate limited (6th attempt)       401 x5 then 429 + Retry-After        401,401,401,401,401,429 retry-after=59 PASS  
+B1 Borrower cannot list all loans                  403 FORBIDDEN                        403 FORBIDDEN                          PASS  
+B2 Borrower cannot read the supervisor summary     403                                  403                                    PASS  
+B3 Librarian cannot read the supervisor summary    403                                  403                                    PASS  
+B4 Librarian cannot use borrower-only endpoints    403                                  403                                    PASS  
+B5 Supervisor CAN read the summary (control)       200                                  200                                    PASS  
+B6 Borrower cannot renew another borrower's loan   403 or 404                           403                                    PASS  
+B7 Borrower cannot dispute another borrower's loan 403 or 404                           403                                    PASS  
+C1 SQL injection in the login email                401 or 422, no SQL error             401                                    PASS  
+C2 SQL injection in a query parameter              422, no SQL error                    422                                    PASS  
+C3 Oversized input (100,000 characters)            422 or 413                           422                                    PASS  
+C4 Too-short input                                 422 VALIDATION_FAILED                422 VALIDATION_FAILED                  PASS  
+C5 Malformed JSON body                             400 or 422, no 500                   422                                    PASS  
+C6 Non-numeric id                                  404                                  404                                    PASS  
+C7 Unknown loan id                                 404 NOT_FOUND                        404 NOT_FOUND                          PASS  
+C8 Unsupported method (DELETE)                     404 or 405                           405                                    PASS  
+D1 Error body shows no internals                   no SQL, paths or stack trace         404                                    PASS  
+D2 Security headers present                        nosniff, DENY, Referrer-Policy, CSP  all present                            PASS  
+D3 No software versions disclosed                  Server: Apache, no X-Powered-By      Server=Apache; X-Powered-By=absent     PASS  
+D4 Login response has no email or password data    token + id/name/role only            clean                                  PASS  
+E1 Own front end origin is allowed                 Allow-Origin: https://localhost:5000 https://localhost:5000                 PASS  
+E2 Other website origin is NOT allowed             never * and never evil.example       https://localhost:5000                 PASS  
+
+
+
+Result: 28 passed, 0 failed
