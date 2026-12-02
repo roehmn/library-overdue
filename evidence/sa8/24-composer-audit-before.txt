@@ -1,0 +1,117 @@
+﻿Found 13 security vulnerability advisories affecting 5 packages:
+Package: laravel/framework
+Severity: low
+Advisory ID: PKSA-yxbx-3c9s-cjt9
+CVE: CVE-2026-128083
+Title: Laravel: Task Output Injection - Concurrency Process
+URL: https://github.com/advisories/GHSA-63hm-g96r-2m2q
+Affected versions: >=13.0.0,<13.40.0|<12.71.0
+Reported at: 2026-11-13T18:54:31+00:00
+--------
+Package: symfony/http-foundation
+Severity: 
+Advisory ID: PKSA-nxjs-s6hn-vb6m
+CVE: CVE-2026-121619
+Title: The "private_ranges" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies
+URL: https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q
+Affected versions: >=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11
+Reported at: 2026-11-04T11:26:51+00:00
+--------
+Package: symfony/http-foundation
+Severity: 
+Advisory ID: PKSA-7b9s-mkdg-qfhs
+CVE: CVE-2026-133748
+Title: CVE-2026-133748: NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through
+URL: https://symfony.com/cve-2026-133748
+Affected versions: >=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11
+Reported at: 2026-11-04T11:23:22+00:00
+--------
+Package: symfony/http-foundation
+Severity: 
+Advisory ID: PKSA-qgp8-6q73-5w6n
+CVE: CVE-2026-135802
+Title: CVE-2026-135802: Generated URLs Can Point to a Host Chosen by the Client
+URL: https://symfony.com/cve-2026-135802
+Affected versions: >=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11
+Reported at: 2026-11-04T10:45:07+00:00
+--------
+Package: symfony/http-foundation
+Severity: 
+Advisory ID: PKSA-mfk7-7n9q-vfyt
+CVE: CVE-2026-135801
+Title: CVE-2026-135801: Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name
+URL: https://symfony.com/cve-2026-135801
+Affected versions: >=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11
+Reported at: 2026-11-04T10:45:07+00:00
+--------
+Package: symfony/http-foundation
+Severity: 
+Advisory ID: PKSA-24ph-xkrh-y79j
+CVE: CVE-2026-118514
+Title: CVE-2026-118514: HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075
+URL: https://symfony.com/cve-2026-118514
+Affected versions: >=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11
+Reported at: 2026-11-04T10:45:07+00:00
+--------
+Package: symfony/http-kernel
+Severity: 
+Advisory ID: PKSA-k1tg-4k6j-w4xf
+CVE: CVE-2026-133743
+Title: CVE-2026-133743: Inline Fragments Let Untrusted Forwarded Headers Change the URLs of asset() and absolute_url(): Incomplete Fix for CVE-2026-123339
+URL: https://symfony.com/cve-2026-133743
+Affected versions: >=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12
+Reported at: 2026-11-25T09:12:09+00:00
+--------
+Package: symfony/http-kernel
+Severity: low
+Advisory ID: PKSA-3gxv-7xhq-mgmz
+CVE: CVE-2026-123339
+Title: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request
+URL: https://github.com/symfony/symfony/security/advisories/GHSA-wg5q-m2ww-f3c9
+Affected versions: >=2.8.44,<3.0.0|>=3.4.14,<4.0.0|>=4.0.14,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11
+Reported at: 2026-11-04T10:45:07+00:00
+--------
+Package: symfony/mailer
+Severity: 
+Advisory ID: PKSA-vqxj-j8fm-1q3k
+CVE: CVE-2026-133751
+Title: CVE-2026-133751: Mailer's require_tls Can Be Bypassed by a Man in the Middle
+URL: https://symfony.com/cve-2026-133751
+Affected versions: >=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12
+Reported at: 2026-11-25T09:22:46+00:00
+--------
+Package: symfony/mailer
+Severity: 
+Advisory ID: PKSA-9r8k-3vgs-8f3v
+CVE: CVE-2026-133755
+Title: CVE-2026-133755: Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS
+URL: https://symfony.com/cve-2026-133755
+Affected versions: >=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12
+Reported at: 2026-11-25T09:22:46+00:00
+--------
+Package: symfony/routing
+Severity: 
+Advisory ID: PKSA-pbtx-4qgh-mmkh
+CVE: CVE-2026-133746
+Title: CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065
+URL: https://symfony.com/cve-2026-133746
+Affected versions: >=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12
+Reported at: 2026-11-25T09:12:09+00:00
+--------
+Package: symfony/routing
+Severity: 
+Advisory ID: PKSA-2vy6-qchn-f13r
+CVE: CVE-2026-133754
+Title: CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host
+URL: https://symfony.com/cve-2026-133754
+Affected versions: >=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12
+Reported at: 2026-11-25T09:12:09+00:00
+--------
+Package: symfony/routing
+Severity: medium
+Advisory ID: PKSA-y8c5-1b7f-r1gj
+CVE: CVE-2026-118516
+Title: CVE-2026-118516: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control
+URL: https://symfony.com/cve-2026-118516
+Affected versions: >=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11
+Reported at: 2026-11-04T10:45:07+00:00

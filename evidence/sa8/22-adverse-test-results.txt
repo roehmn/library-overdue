@@ -1,5 +1,5 @@
 ﻿Adverse test results - Project 14 Library Overdue Notification System (fictional demo data)
-Run: 2026-12-02 13:46:58   API: https://localhost:8443/api/v1
+Run: 2026-12-02 14:48:58   API: https://localhost:8443/api/v1
 
 
 Id Test                                            Expected                             Actual                                 Result
@@ -10,7 +10,7 @@ A3 Tampered token is refused                       401                          
 A4 Logout revokes the token                        200 then 204 then 401                200, 204, 401                          PASS  
 A5 Wrong password is refused                       401 INVALID_CREDENTIALS              401 INVALID_CREDENTIALS                PASS  
 A6 Unknown email and wrong password look identical same status, code, message           401 / 401                              PASS  
-A7 Brute force is rate limited (6th attempt)       401 x5 then 429 + Retry-After        401,401,401,401,401,429 retry-after=59 PASS  
+A7 Brute force is rate limited (6th attempt)       401 x5 then 429 + Retry-After        401,401,401,401,401,429 retry-after=60 PASS  
 B1 Borrower cannot list all loans                  403 FORBIDDEN                        403 FORBIDDEN                          PASS  
 B2 Borrower cannot read the supervisor summary     403                                  403                                    PASS  
 B3 Librarian cannot read the supervisor summary    403                                  403                                    PASS  
